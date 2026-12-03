@@ -163,11 +163,11 @@ export default function App() {
           </p>
           <ul className="space-y-4">
             <li>
-              <a href="https://doi.org/10.1101/2024.12.15.628568" className="no-underline transition-all hover:underline" style={{color: '#2D7A7A'}} target="_blank" rel="noopener noreferrer">
-                Echidna: A Bayesian Framework for Quantifying Gene Dosage Effect Impacting Phenotypic Plasticity
+              <a href="https://www.nature.com/articles/s41592-026-03279-4" className="no-underline transition-all hover:underline" style={{color: '#2D7A7A'}} target="_blank" rel="noopener noreferrer">
+                Echidna: A Bayesian Framework for Integrative Inference of Copy Number Alterations Impacting Phenotypic Plasticity
               </a>
               <div className="mt-1 text-sm text-gray-600">
-                Fan, Joy Linyue*, <span className="font-semibold">Mingxuan Zhang*</span>, William O'Brien, Joshua D. Myers, Johannes C. Melms, Jana Biermann, Edridge D'Souza, et al. <span className="italic">In Revision, Nature Methods</span> (2024)
+                Fan, Joy Linyue*, <span className="font-semibold">Mingxuan Zhang*</span>, William O'Brien, Joshua D. Myers, Sharanya Chatterjee, Kevin Hoffer-Hawlik, Nicolas Beltran-Velez, et al. <span className="italic">Nature Methods</span> (2026)
               </div>
             </li>
             <li>
@@ -179,11 +179,11 @@ export default function App() {
               </div>
             </li>
             <li>
-              <a href="https://doi.org/10.48550/ARXIV.2603.16708" className="no-underline transition-all hover:underline" style={{color: '#2D7A7A'}} target="_blank" rel="noopener noreferrer">
+              <a href="https://proceedings.mlr.press/v337/zweig26b.html" className="no-underline transition-all hover:underline" style={{color: '#2D7A7A'}} target="_blank" rel="noopener noreferrer">
                 Learning Lineage-Guided Geodesics with Finsler Geometry
               </a>
               <div className="mt-1 text-sm text-gray-600">
-                Zweig, Aaron*, <span className="font-semibold">Mingxuan Zhang*</span>, David A. Knowles, and Elham Azizi. <span className="italic">In Review, UAI 2026</span> (2026)
+                Zweig, Aaron*, <span className="font-semibold">Mingxuan Zhang*</span>, David A. Knowles, and Elham Azizi. <span className="italic">Proceedings of the 42nd Conference on Uncertainty in Artificial Intelligence (UAI)</span>, PMLR 337: 8375–86 (2026)
               </div>
             </li>
             <li>
